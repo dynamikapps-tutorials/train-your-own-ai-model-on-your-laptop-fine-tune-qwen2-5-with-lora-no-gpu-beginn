@@ -1,0 +1,10 @@
+# Install torch FIRST from the PyTorch CPU index (small, no CUDA):
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch==2.14.1
+# then: pip install -r requirements.txt
+torch==2.14.1
+transformers==5.18.0
+trl==1.14.1
+peft==0.21.2
+datasets==5.0.1
+accelerate==1.15.0
+streamlit==1.65.0

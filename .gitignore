@@ -1,0 +1,18 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Training outputs
+data.jsonl
+checkpoints/
+my_ai_model/
+techflow-qwen/
+st.log
+
+# Hugging Face cache (if you point HF_HOME inside the project)
+.cache/
+huggingface/

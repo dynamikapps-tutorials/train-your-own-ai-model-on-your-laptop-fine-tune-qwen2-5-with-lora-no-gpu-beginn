@@ -1,0 +1,4 @@
+# Used by the automated check: everything in requirements.txt plus the test runner.
+# (torch is installed first from the PyTorch CPU index, see README.)
+-r requirements.txt
+pytest==9.1.1
